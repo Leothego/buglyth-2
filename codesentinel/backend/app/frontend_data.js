@@ -1,0 +1,3 @@
+window.CodesentinelFrontendConfig = {
+  apiBase: "/api",
+};

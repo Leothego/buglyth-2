@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: buglyth
+    runtime: python
+    plan: free
+    buildCommand: pip install -r codesentinel/backend/requirements.txt
+    startCommand: uvicorn codesentinel.backend.app.api:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.11

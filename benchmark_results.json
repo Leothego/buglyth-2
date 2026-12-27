@@ -1,0 +1,102 @@
+[
+  {
+    "task_id": "BGL/01",
+    "expected_category": "security",
+    "actual_category": "security",
+    "expected_severity": "critical",
+    "actual_severity": "critical",
+    "status": "Passed",
+    "latency_s": 1.509,
+    "finding_count": 1
+  },
+  {
+    "task_id": "BGL/02",
+    "expected_category": "auth",
+    "actual_category": "auth",
+    "expected_severity": "high",
+    "actual_severity": "medium",
+    "status": "Mismatch",
+    "latency_s": 0.067,
+    "finding_count": 1
+  },
+  {
+    "task_id": "BGL/03",
+    "expected_category": "cryptography",
+    "actual_category": "cryptography",
+    "expected_severity": "high",
+    "actual_severity": "medium",
+    "status": "Mismatch",
+    "latency_s": 0.075,
+    "finding_count": 1
+  },
+  {
+    "task_id": "BGL/04",
+    "expected_category": "dangerous_function",
+    "actual_category": "dangerous_function",
+    "expected_severity": "critical",
+    "actual_severity": "high",
+    "status": "Mismatch",
+    "latency_s": 0.064,
+    "finding_count": 1
+  },
+  {
+    "task_id": "BGL/05",
+    "expected_category": "resource_leak",
+    "actual_category": "resource_leak",
+    "expected_severity": "medium",
+    "actual_severity": "low",
+    "status": "Mismatch",
+    "latency_s": 0.103,
+    "finding_count": 2
+  },
+  {
+    "task_id": "BGL/06",
+    "expected_category": "memory",
+    "actual_category": "memory",
+    "expected_severity": "medium",
+    "actual_severity": "low",
+    "status": "Mismatch",
+    "latency_s": 0.059,
+    "finding_count": 1
+  },
+  {
+    "task_id": "BGL/07",
+    "expected_category": "concurrency",
+    "actual_category": "concurrency",
+    "expected_severity": "high",
+    "actual_severity": "low",
+    "status": "Mismatch",
+    "latency_s": 0.052,
+    "finding_count": 1
+  },
+  {
+    "task_id": "BGL/08",
+    "expected_category": "networking",
+    "actual_category": "networking",
+    "expected_severity": "high",
+    "actual_severity": "medium",
+    "status": "Mismatch",
+    "latency_s": 0.114,
+    "finding_count": 2
+  },
+  {
+    "task_id": "BGL/09",
+    "expected_category": "api_misuse",
+    "actual_category": "api_misuse",
+    "expected_severity": "critical",
+    "actual_severity": "low",
+    "status": "Mismatch",
+    "latency_s": 0.047,
+    "finding_count": 1
+  },
+  {
+    "task_id": "BGL/10",
+    "expected_category": "performance",
+    "actual_category": "performance",
+    "expected_severity": "low",
+    "actual_severity": "low",
+    "status": "Passed",
+    "latency_s": 0.071,
+    "finding_count": 1
+  }
+]
