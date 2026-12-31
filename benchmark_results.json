@@ -6,7 +6,7 @@
     "expected_severity": "critical",
     "actual_severity": "critical",
     "status": "Passed",
-    "latency_s": 1.509,
+    "latency_s": 1.272,
     "finding_count": 1
   },
   {
@@ -16,7 +16,7 @@
     "expected_severity": "high",
     "actual_severity": "medium",
     "status": "Mismatch",
-    "latency_s": 0.067,
+    "latency_s": 0.037,
     "finding_count": 1
   },
   {
@@ -26,7 +26,7 @@
     "expected_severity": "high",
     "actual_severity": "medium",
     "status": "Mismatch",
-    "latency_s": 0.075,
+    "latency_s": 0.042,
     "finding_count": 1
   },
   {
@@ -36,7 +36,7 @@
     "expected_severity": "critical",
     "actual_severity": "high",
     "status": "Mismatch",
-    "latency_s": 0.064,
+    "latency_s": 0.042,
     "finding_count": 1
   },
   {
@@ -46,7 +46,7 @@
     "expected_severity": "medium",
     "actual_severity": "low",
     "status": "Mismatch",
-    "latency_s": 0.103,
+    "latency_s": 0.051,
     "finding_count": 2
   },
   {
@@ -56,7 +56,7 @@
     "expected_severity": "medium",
     "actual_severity": "low",
     "status": "Mismatch",
-    "latency_s": 0.059,
+    "latency_s": 0.049,
     "finding_count": 1
   },
   {
@@ -66,7 +66,7 @@
     "expected_severity": "high",
     "actual_severity": "low",
     "status": "Mismatch",
-    "latency_s": 0.052,
+    "latency_s": 0.035,
     "finding_count": 1
   },
   {
@@ -76,7 +76,7 @@
     "expected_severity": "high",
     "actual_severity": "medium",
     "status": "Mismatch",
-    "latency_s": 0.114,
+    "latency_s": 0.057,
     "finding_count": 2
   },
   {
@@ -86,7 +86,7 @@
     "expected_severity": "critical",
     "actual_severity": "low",
     "status": "Mismatch",
-    "latency_s": 0.047,
+    "latency_s": 0.032,
     "finding_count": 1
   },
   {
@@ -96,7 +96,7 @@
     "expected_severity": "low",
     "actual_severity": "low",
     "status": "Passed",
-    "latency_s": 0.071,
+    "latency_s": 0.044,
     "finding_count": 1
   }
 ]
